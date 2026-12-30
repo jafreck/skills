@@ -2,7 +2,7 @@
 
 These are mine, but you can have them.
 
-Auto-synced to `~/.claude` on commit/checkout/pull.
+Auto-synced to `~/.claude/skills` and `~/.gemini/config/skills` (Antigravity) on commit/checkout/pull.
 
 ## Setup
 
@@ -16,18 +16,9 @@ cd ~/Source/skills
 
 | Skill | Description |
 |---|---|
-| `/adr-writer` | Draft Architecture Decision Records (ADRs) from project context |
-| `/algorithm-visualization-web` | Build a lightweight web visualization for an algorithm with playback controls |
-| `/architecture-diagram-generator` | Generate architecture diagrams using Mermaid (optional C4-style) |
-| `/changelog-from-commits` | Generate changelog sections from commit history |
-| `/docs-sync` | Check docs against repo behavior and produce an outdated-docs report |
-| `/git-commit-format` | Enforce commit subject format: `type(scope): summary (#issue)` |
-| `/live-monitor` | Poll a log file for new lines while a named process is running |
-| `/mermaid-dependency-graph` | Generate Mermaid dependency graphs for modules/services/systems |
-| `/mermaid-request-flow-chart` | Generate Mermaid request flow charts |
-| `/mermaid-sequence-request-chart` | Generate Mermaid sequence diagrams for request lifecycles |
-| `/run-cadre` | Run cadre against a config file (defaults to `~/.cadre`) |
-
+| `/first-principles-audit` | Ruthlessly audit a project, subsystem, or recent changes from first principles to simplify and cut complexity |
+| `/issue-triage-and-fix` | Skeptically evaluate open GitHub issues and open clean PRs for the ones worth fixing |
+| `/pr-triage-review` | Skeptically review or triage GitHub PRs and decide whether to merge, simplify, fix, or close |
 
 ## Adding a skill
 
@@ -39,7 +30,8 @@ name: my-skill
 description: What it does and when to use it.
 ---
 
-Instructions for Claude go here.
+Instructions go here.
+EOF
 ```
 
 ## Related
