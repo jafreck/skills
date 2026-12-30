@@ -2,15 +2,17 @@
 
 These are mine, but you can have them.
 
-Auto-synced to `~/.claude/skills` and `~/.gemini/config/skills` (Antigravity) on commit/checkout/pull.
+Symlinked per-skill into Claude Code (`~/.claude/skills`), Antigravity (`~/.gemini/config/skills`), GitHub Copilot (`~/.copilot/skills`), and Codex (`~/.codex/skills`).
 
 ## Setup
 
 ```bash
 git clone <this-repo> ~/Source/skills
 cd ~/Source/skills
-./install-hooks.sh   # auto-sync on every commit/pull/branch switch
+./install.sh
 ```
+
+Re-run `./install.sh` after adding or removing a skill directory; edits to existing skills are live immediately.
 
 ## Skills
 
@@ -23,8 +25,8 @@ cd ~/Source/skills
 ## Adding a skill
 
 ```bash
-mkdir .claude/skills/my-skill
-cat > .claude/skills/my-skill/SKILL.md <<'EOF'
+mkdir skills/my-skill
+cat > skills/my-skill/SKILL.md <<'EOF'
 ---
 name: my-skill
 description: What it does and when to use it.
@@ -32,6 +34,7 @@ description: What it does and when to use it.
 
 Instructions go here.
 EOF
+./install.sh
 ```
 
 ## Related
